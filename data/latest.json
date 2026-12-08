@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T09:40:45.807206+00:00",
+  "fetchedAt": "2026-12-08T23:01:08.711369+00:00",
   "meta": {
     "schemaVersion": "4.0",
     "source": "FRED + Google News RSS",
@@ -18,7 +18,7 @@
     },
     "fedRate": {
       "value": 3.89,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "cadence": "daily",
       "series": "EFFR",
       "displayName": "Effective Federal Funds Rate"
@@ -56,9 +56,9 @@
       "cadence": "daily",
       "method": "proxy",
       "components": {
-        "vix": 21.67,
+        "vix": 23.26,
         "brent": 98.28,
-        "eurusd": 1.0894,
+        "eurusd": 1.0841,
         "us10y": 5.01
       }
     }
@@ -73,7 +73,7 @@
       "name": "Europa",
       "score": 56.0,
       "label": "Beobachten",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "summary": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "driverText": "Europa wird hier über Preisdruck, Zinsniveau und den Euro gegenüber dem US-Dollar gelesen. Ein schwächerer Euro und hoher Preisdruck erhöhen den Stress im Block.",
       "inflation": {
@@ -86,15 +86,15 @@
       "growthOrRate": {
         "label": "ECB Einlagezins",
         "value": 2.5,
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "unit": "%",
         "cadence": "daily",
         "series": "ECBDFR"
       },
       "fx": {
         "label": "EUR/USD",
-        "value": 1.0894,
-        "date": "2026-11-23",
+        "value": 1.0841,
+        "date": "2026-12-04",
         "unit": "",
         "cadence": "daily",
         "series": "DEXUSEU"
@@ -124,8 +124,8 @@
       },
       "fx": {
         "label": "JPY pro USD",
-        "value": 159.28,
-        "date": "2026-11-23",
+        "value": 160.55,
+        "date": "2026-12-04",
         "unit": "",
         "cadence": "daily",
         "series": "DEXJPUS"
@@ -155,8 +155,8 @@
       },
       "fx": {
         "label": "CNY pro USD",
-        "value": 6.6643,
-        "date": "2026-11-23",
+        "value": 6.6701,
+        "date": "2026-12-04",
         "unit": "",
         "cadence": "daily",
         "series": "DEXCHUS"
@@ -176,9 +176,9 @@
     {
       "label": "VIX",
       "icon": "⚡",
-      "val": 21.67,
-      "chg": 3.21,
-      "chgPct": 17.39,
+      "val": 23.26,
+      "chg": 1.59,
+      "chgPct": 7.34,
       "unit": "",
       "dec": 2
     },
@@ -195,10 +195,19 @@
       "label": "US 10Y",
       "icon": "📉",
       "val": 5.01,
-      "chg": -0.07,
-      "chgPct": -1.38,
+      "chg": 0.0,
+      "chgPct": 0.0,
       "unit": "%",
       "dec": 2
+    },
+    {
+      "label": "EUR/USD",
+      "icon": "💱",
+      "val": 1.0841,
+      "chg": 0.0022,
+      "chgPct": 0.2,
+      "unit": "",
+      "dec": 4
     }
   ],
   "history": {
@@ -6875,6 +6884,10 @@
       },
       {
         "date": "2026-12-04",
+        "value": 3.89
+      },
+      {
+        "date": "2026-12-07",
         "value": 3.89
       }
     ],
