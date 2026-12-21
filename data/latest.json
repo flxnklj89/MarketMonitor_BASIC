@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T03:49:57.108301+00:00",
+  "fetchedAt": "2026-12-21T11:28:47.485281+00:00",
   "meta": {
     "schemaVersion": "4.0",
     "source": "FRED + Google News RSS",
@@ -20562,9 +20562,9 @@
   },
   "news": [
     {
-      "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+      "title": "Stocks post gains as investors weigh AI, inflation risks",
       "source": "Reuters",
-      "publishedAt": "2026-12-21T00:51:27+00:00",
+      "publishedAt": "2026-12-21T10:15:43+00:00",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
@@ -20580,9 +20580,27 @@
       ]
     },
     {
-      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+      "title": "CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you?",
+      "source": "The Berkshire Edge",
+      "publishedAt": "2026-12-21T05:05:19+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQWRtS0w4NEQyOF8zX29xdkEzdFZ4R25TYkJJU0VpbEdqWTdqcVN5Qm9kckx0czMzX2lwUU9uZHF1MktqWUhfRFBYQkQ4ZGJwWXp3NFU0NkpkRzV4MWladDZWbW9rdFZ0b1RDWk5uYmJBWDNjMV85aElfSUoyWnFuaEM1eU9oQlFqTEgyb0NvZkk3bmhpVWxxc01PMkhsVmJFU3N6SA?oc=5",
+      "bucket": "Zinsen / Inflation",
+      "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
+      "impact": "Mittel bis hoch, weil Zins- und Inflationspfade fast alle Anlageklassen beeinflussen.",
+      "probability": "Hoch, wenn die Nachricht harte Daten oder klare Aussagen von Zentralbanken enthält.",
+      "horizon": "Von sofort bis mehrere Wochen.",
+      "priceEffect": "Besonders betroffen sind Staatsanleihen, Wachstumstitel, US-Dollar, Gold und breite Aktienindizes.",
+      "assets": [
+        "Staatsanleihen",
+        "Aktien",
+        "US-Dollar",
+        "Gold"
+      ]
+    },
+    {
+      "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
       "source": "Bloomberg.com",
-      "publishedAt": "2026-12-21T02:10:00+00:00",
+      "publishedAt": "2026-12-21T10:33:35+00:00",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
       "bucket": "Marktkontext",
       "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
@@ -20597,9 +20615,26 @@
       ]
     },
     {
+      "title": "China vows all-out support for stocks amid calls to refine ‘national team’ role",
+      "source": "South China Morning Post",
+      "publishedAt": "2026-12-21T07:00:06+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeHpndW43R1JJWU5uVGhzWnBMOWJzYnRoQlFsd1JXU2dTTThhWFNValJIU2lSX1diRDlKYkpad1VCa1dfdVpQaVJkUVdtS1NaYzdxbm42dG5kX2lRLXNKMTYxdWdFaXA4WU52X0lZZC1xdmZBekFzWFFZSVpYNTFqTnJNV2NUS2N3UkNYY0xFZG1YUDZ5WG50YVFIcDdOOVphN2w2M0FWcS13MXNWODE0bDhDNWFtVFBBNUhsRmVOckRHeTBDUHRkYW44ejNWYmRBSlpIMGtsRdIB1wFBVV95cUxNbGI4T2FVdkphR2ZWamVMMnF3X001dndHMlFtRXJjVDFMejE1TDlMS0dyb3NPejl2Z0xsRlhCWGlTRFBVczZzVXFYdWZlVTNBMEVUS2FkcG9DRm9LREt5WTV6bjRkZjllVnpYdmE3NUN4c1dpa09YSkxYNEs2QUJQcGtRUkhSbndIUWNyTm9iVjFJSzZHQzBkRVFOejh1YW1ZbzA0aUFudnNqdDVvZWQtalVSQjhDVl9DbEc5S3VRb2s1akd0RE1RSzRmX2hIamladkt0QmNSRQ?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
       "title": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
       "source": "FXEmpire",
-      "publishedAt": "2026-12-21T01:26:40+00:00",
+      "publishedAt": "2026-12-21T02:02:00+00:00",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
       "bucket": "Zinsen / Inflation",
       "summary": "Die Meldung verschiebt Erwartungen an Zentralbanken, Zinsen oder Inflation. Das trifft oft direkt auf Bewertungen und Renditen.",
@@ -20615,54 +20650,20 @@
       ]
     },
     {
-      "title": "Japan Stock Market May Add To Its Winnings On Monday",
-      "source": "Nasdaq",
-      "publishedAt": "2026-12-20T23:18:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTI0bkwyUl9NMkh0aW5LdXRRa05ZNWdEZHFoQzg2U0RVd1hod2cxcUwtRk1UbjlIckJjUkZWRW9OSGM5MEJWcHRyMkk3SFB3dktUS29WdUVEQWg5Y0RsT2dUQVY2bzV6RjZfbjdHYkpLWVE5Ty1GUk1wQ0REaHlibXF2c1NDa2M?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "title": "After Micron's Latest Earnings, Here's My Prediction for the Stock Price by the End of 2027",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-21T09:06:01+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVUl2S2hKVVBPNXp6dWhLRE5GanVyTjhlc3hNQUxxT2JsTkctWWU4QWdPQmpZSzl0cU4zS3dLT3FWelhSalNmN1JTbjNYa3RkcUVmQ1FRd0tnNlhuRnMwNVgwbmJyanVvTWdxVWxPd2puSkJYaE1UZ2VhWkw2RlhvbEptWW0xenBOQUtpeXZmUFJDYXJoZk1wekNEZUVEaDl2R3lfNlltbWNfTkc2TUEyN2UzcVpnWFR0ZUtyUTFWY1ZjMDNTMi1vYTdMUQ?oc=5",
+      "bucket": "Unternehmensgewinne",
+      "summary": "Die Meldung zeigt, ob Unternehmen mit Kosten, Nachfrage und Margendruck besser oder schlechter klarkommen als gedacht.",
+      "impact": "Mittel, manchmal hoch – je nachdem, wie groß und richtungsweisend die betroffenen Unternehmen sind.",
+      "probability": "Hoch, wenn mehrere große Unternehmen in dieselbe Richtung überraschen.",
+      "horizon": "Kurzfristig bis zur nächsten Berichtswelle.",
+      "priceEffect": "Direkt betroffen sind Einzelaktien, Sektoren und oft auch der Gesamtmarkt über die Gewinnschätzungen.",
       "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
-      ]
-    },
-    {
-      "title": "Why China’s stock market can’t keep up with India’s",
-      "source": "The Japan Times",
-      "publishedAt": "2026-12-20T04:17:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNazBLdFpVbkFTU2huOGtnTHh5X3BUVjNfa2pZOXd6M1lYNFhEYWJhUXFMekRQUTRVd2hnTWh4QmVGZld5NWFmc0E5dU1nRWdsUFBVellLcnF1bGRBdXBZZi00XzNLbUlTMHctZl9yVkVrcUhZd1lMVzdfYmRBN1UzN2o1VXRVOFRMZXV5WjVRMk5UdTlf?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
-      ]
-    },
-    {
-      "title": "China's stock backstop may get bigger and more open, a state-linked paper hints",
-      "source": "investingLive",
-      "publishedAt": "2026-12-20T23:58:27+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd2g2XzhNellzNEJjQ3lELXk4RGpDX18wTzk5NnlrRHFUc203LVlleVJqMGo3dC1peFBzYUl2aWVvbzZGdVpDWHhuQ1kzWjdPYnBZbDJrTm5BckR2RnVKV25HOUY4Q0J5d256Qk1adTA4bmVCTm1vMS1BNTRpc012emV4eERSR2g2M21Za3NaczJBeVcwcnBNVG5DWWJwLXl0a3VVeWRsZWVrMHJnVmJUU3hEeEZ3UlhwWFhaSTF6VV91ZTg?oc=5",
-      "bucket": "Globales Wachstum",
-      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
-      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
-      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
-      "horizon": "Tage bis Wochen.",
-      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
-      "assets": [
-        "Weltaktien",
-        "Währungen",
-        "Rohstoffe"
+        "Aktien",
+        "Sektoren",
+        "Gewinnschätzungen"
       ]
     }
   ]
