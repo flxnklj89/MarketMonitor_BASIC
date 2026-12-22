@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T15:31:06.449866+00:00",
+  "fetchedAt": "2026-12-22T21:13:24.258784+00:00",
   "meta": {
     "schemaVersion": "4.0",
     "source": "FRED + Google News RSS",
@@ -36,10 +36,10 @@
       }
     },
     "sp500": {
-      "ytd": 6.46,
+      "ytd": 7.15,
       "first": 6858.47,
-      "latest": 7301.33,
-      "date": "2026-12-18",
+      "latest": 7349.16,
+      "date": "2026-12-21",
       "cadence": "daily",
       "series": "SP500"
     },
@@ -167,9 +167,9 @@
     {
       "label": "SPX",
       "icon": "📊",
-      "val": 7301.33,
-      "chg": 104.73,
-      "chgPct": 1.46,
+      "val": 7349.16,
+      "chg": 47.83,
+      "chgPct": 0.66,
       "unit": "",
       "dec": 2
     },
@@ -13629,6 +13629,10 @@
       {
         "date": "2026-12-18",
         "value": 7301.33
+      },
+      {
+        "date": "2026-12-21",
+        "value": 7349.16
       }
     ],
     "sentiment": [
@@ -20568,5 +20572,109 @@
       }
     ]
   },
-  "news": []
+  "news": [
+    {
+      "title": "Wall Street slips, oil surges amid US chip limits and Mideast tensions",
+      "source": "Reuters",
+      "publishedAt": "2026-12-22T15:21:38+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+      "bucket": "Energie / Inflation",
+      "summary": "Die Meldung betrifft Energiepreise oder Lieferwege. Das ist wichtig, weil Energie direkt auf Inflation, Transportkosten und Risikoappetit wirkt.",
+      "impact": "Hoch, wenn der Preisanstieg anhält oder Lieferwege gestört bleiben.",
+      "probability": "Mittel bis hoch, wenn die Meldung anhaltende Angebotsknappheit beschreibt.",
+      "horizon": "Sofort bis einige Wochen.",
+      "priceEffect": "Vor allem Öl, Energieaktien, Inflationserwartungen, Staatsanleihen und zinssensitive Aktien könnten reagieren.",
+      "assets": [
+        "Öl",
+        "Energieaktien",
+        "Inflation",
+        "Staatsanleihen"
+      ]
+    },
+    {
+      "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+      "source": "CNBC",
+      "publishedAt": "2026-12-22T16:25:16+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR1h1TXBGemRUckY0a2RYX3M0emxTQ3JTcjNfNVJqRGtBTW5MN1VEQ1BIVE9lRFV0OTJnU3l6Qmxoak1MX1pIQ2JKUnpvTjZTdF9CbG8zclF6cTM2UnpqNGgtemV6NS1oazJMY09lV3lJVXF6TFcwVnVuVmxzYWVBc0pNTTVGVnQ3ZjBPZDJTTnFISU1zTWNkVXU5cXV3eEdqME5velhEOWE5dWY4cEJoZnhaMUJybVVuYVhrYUVVRnZvaUpJeHdN?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
+      "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+      "source": "Nasdaq",
+      "publishedAt": "2026-12-22T18:24:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
+      "title": "Wall Street falls as chip stocks slide on China export concerns",
+      "source": "The Journal Record",
+      "publishedAt": "2026-12-22T17:43:15+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEFfVlBPVkFSZmlQbjdhRW5zWDBBeEZDNHpnVGpRNy1id0JzUV9TU19EZ3JDODhsaWRFOVpWbGVvVURveXc5akFvZFg0d1cxQmR2OXNLZEFjdUw0OGtnRUxoRzBvV0tzRjNEMWNGUmgzMVJqZExiV01GVHBpTkVzVThxZmpESFkwWjYwZEYtUXh5aTROMVE?oc=5",
+      "bucket": "Globales Wachstum",
+      "summary": "Die Meldung betrifft wichtige Wirtschaftsblöcke außerhalb der USA. Das ist relevant für Nachfrage, Währungen, Industrie und Rohstoffe.",
+      "impact": "Mittel, bei großen Wachstums- oder Währungssignalen auch hoch.",
+      "probability": "Mittel, weil globale Themen oft über mehrere Tage in Marktpreise einsickern.",
+      "horizon": "Tage bis Wochen.",
+      "priceEffect": "Weltaktien, Rohstoffe, Exportwerte und regionale Währungen könnten besonders reagieren.",
+      "assets": [
+        "Weltaktien",
+        "Währungen",
+        "Rohstoffe"
+      ]
+    },
+    {
+      "title": "Stocks Rode an Earnings Boom in 2026. What’s Next?",
+      "source": "Morningstar",
+      "publishedAt": "2026-12-22T16:28:38+00:00",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDBFTVVrdG9IZ1d3WjJSRjB2X2RTOUpfSzhBVzBrN3o3REo0TXFkdmQxWTgzbWF1YXJVU3BuNXFCMUFwNHU2R0hkT09iYUNnR0psbC1SVFIxRXp0UWVEOVZYcTkzUFZNWVFxWjNaNzM2RC15dTdVeWd5VDZKNzVpckhQWnE1M00?oc=5",
+      "bucket": "Unternehmensgewinne",
+      "summary": "Die Meldung zeigt, ob Unternehmen mit Kosten, Nachfrage und Margendruck besser oder schlechter klarkommen als gedacht.",
+      "impact": "Mittel, manchmal hoch – je nachdem, wie groß und richtungsweisend die betroffenen Unternehmen sind.",
+      "probability": "Hoch, wenn mehrere große Unternehmen in dieselbe Richtung überraschen.",
+      "horizon": "Kurzfristig bis zur nächsten Berichtswelle.",
+      "priceEffect": "Direkt betroffen sind Einzelaktien, Sektoren und oft auch der Gesamtmarkt über die Gewinnschätzungen.",
+      "assets": [
+        "Aktien",
+        "Sektoren",
+        "Gewinnschätzungen"
+      ]
+    },
+    {
+      "title": "US consumer confidence falls in December amid stock market selloff",
+      "source": "The Mighty 790 KFGO",
+      "publishedAt": "2026-12-22T15:30:38+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFBOSWhkNzRVUTZjdjVtX1VEeUVQb3lPUF91TGk4V1NTZnlndWRjOWlxR1JzSXJheXMzMEF1cEU0clVkcjRoYXJ1dGVyTm1DQXo4YXBCX2J1NUxQUlN2OFRJU1QxMXhRdG1OWW50Q19TbnlkVEdLaWhQTFB3ZEF3WDdnR2d5SzRlUDFrVFQ1ZVpSUU11cVNQQVZQVQ?oc=5",
+      "bucket": "Marktkontext",
+      "summary": "Die Meldung liefert zusätzlichen Kontext dafür, wie Risikoappetit, Wachstumserwartungen oder Inflation kurzfristig verschoben werden können.",
+      "impact": "Eher mittel. Der Effekt hängt davon ab, ob weitere Daten die Meldung bestätigen.",
+      "probability": "Mittel. Einzelmeldungen bewegen Märkte oft erst dann stärker, wenn Folgeinfos nachkommen.",
+      "horizon": "Kurzfristig bis einige Tage.",
+      "priceEffect": "Am ehesten betroffen sind breite Aktienindizes, Anleihen oder Währungen – je nachdem, worauf die Meldung einzahlt.",
+      "assets": [
+        "Aktien",
+        "Anleihen",
+        "Währungen"
+      ]
+    }
+  ]
 }
